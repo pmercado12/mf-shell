@@ -1,0 +1,19 @@
+<mat-sidenav-container class="example-container">
+  <mat-sidenav-content>
+    <mat-toolbar class="app-toolbar">
+      <div class="left-group">
+        <span>SIGEP</span>
+      </div>
+      <div>
+        <button matButton [matMenuTriggerFor]="animals">Registro Beneficiario</button>
+        <mat-menu #animals="matMenu">
+          <button mat-menu-item routerLink="./formularioRegistro" >Persona Natural</button>
+          <button mat-menu-item >Persona Juridica</button>
+        </mat-menu>
+      </div>
+    </mat-toolbar>
+    <div class="contenido-principal">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,29 @@
+{
+  "modulos":{
+    "apiUrl":"/auth",
+    "publicUrl":"/public",
+    "comprvUrl":"/rs-proveedores",
+    "ms-cla":"/ms-cla"
+  },  
+  "auth":{    
+    "redirectUri": "http://localhost:4200/admin/inicio"
+  },  
+  "keycloak":{
+    "issuer": "http://appfrontend.apps.gob.bo:30080/keycloak/realms/test-realm",
+    "clientId": "test-sicoes-client",  
+    "redirectUri": "http://localhost:4200/admin/inicio",
+    "responseType": "code",    
+    "scope": "openid profile email", 
+    "showDebugInformation": true,
+    "requireHttps": false,
+    "sessionChecksEnabled": false,
+     "useSilentRefresh": false,
+    "timeoutFactor": 0.75
+  },          
+  "moduleShell":{
+    "mf-shell": "http://appfrontend.apps.gob.bo:30080/remoteEntry.json"
+  },          
+  "modulesFederation":{
+    "ben-registro-natutal": "http://appfrontend.apps.gob.bo:30080/ben-registro-natutal/remoteEntry.json"
+  }
+} 

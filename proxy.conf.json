@@ -1,0 +1,22 @@
+{
+  "/rs-proveedores/*": {
+    "target": "https://preprod.sigep.gob.bo",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/ms-cla": {
+    "target": "http://appfrontend.apps.gob.bo:30080",
+    "target3": "http://localhost:7171",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/keycloak": {
+    "target2": "http://appfrontend.apps.gob.bo:30080",
+    "target": "http://localhost:7171",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
